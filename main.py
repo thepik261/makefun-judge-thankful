@@ -22,7 +22,7 @@ TEXT = (
     "Stay a little longer.\n"
     "\n"
     "Thank you for reading\n"
-    "all the way down here.\n"
+    "all the way down.\n"
 )
 
 
